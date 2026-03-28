@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>IB Exteriors — Canton, Ohio Roofing & Siding</title>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet"/>
+<style>
+:root{--blue:#1B3F72;--dark-blue:#112B54;--mid-blue:#234E8A;--sky:#2979CC;--light-blue:#EAF1FB;--orange:#E87722;--dark-orange:#C5641A;--white:#FFFFFF;--off:#F6F8FC;--text:#1B2D4A;--mid:#5A6E8A;--border:rgba(27,63,114,0.1);}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--off);color:var(--text);font-family:'Source Sans 3',sans-serif;overflow-x:hidden;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:var(--dark-blue);display:flex;align-items:center;justify-content:space-between;padding:0 56px;height:68px;}
+.nl{font-family:'Fjalla One',sans-serif;font-size:1.4rem;letter-spacing:1px;color:var(--white);text-decoration:none;text-transform:uppercase;}
+.nl span{color:var(--orange);}
+.nav-links{display:flex;gap:32px;list-style:none;align-items:center;}
+.nav-links a{font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.5);text-decoration:none;transition:color 0.2s;}
+.nav-links a:hover{color:var(--orange);}
+.nc{background:var(--orange)!important;color:var(--white)!important;padding:10px 24px;font-weight:600!important;}
+
+.hero{min-height:100vh;padding-top:68px;background:var(--blue);display:flex;align-items:center;position:relative;overflow:hidden;}
+/* Rooftop angle pattern */
+.hero-roof{position:absolute;bottom:0;left:0;right:0;height:160px;background:var(--dark-blue);clip-path:polygon(0 60%,50% 0%,100% 60%,100% 100%,0 100%);pointer-events:none;opacity:0.4;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.03) 1px,transparent 1px);background-size:60px 60px;pointer-events:none;}
+.hero-inner{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 56px;display:grid;grid-template-columns:1fr 440px;gap:60px;align-items:center;width:100%;}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(232,119,34,0.15);border:1px solid rgba(232,119,34,0.4);color:var(--orange);font-size:0.7rem;font-weight:600;letter-spacing:4px;text-transform:uppercase;padding:8px 18px;margin-bottom:24px;width:fit-content;opacity:0;animation:fu 0.5s 0.1s forwards;}
+h1{font-family:'Fjalla One',sans-serif;font-size:clamp(3rem,6vw,6.5rem);line-height:0.95;color:var(--white);text-transform:uppercase;letter-spacing:1px;margin-bottom:20px;opacity:0;animation:fu 0.5s 0.2s forwards;}
+h1 span{color:var(--orange);}
+.sub{font-size:1rem;font-weight:300;font-style:italic;color:rgba(255,255,255,0.55);margin-bottom:32px;opacity:0;animation:fu 0.5s 0.32s forwards;}
+.desc{font-size:0.95rem;font-weight:300;line-height:1.85;color:rgba(255,255,255,0.65);max-width:460px;margin-bottom:48px;opacity:0;animation:fu 0.5s 0.44s forwards;}
+.btns{display:flex;gap:14px;flex-wrap:wrap;opacity:0;animation:fu 0.5s 0.56s forwards;}
+.bo{display:inline-block;background:var(--orange);color:var(--white);font-family:'Fjalla One',sans-serif;font-size:0.95rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:14px 36px;transition:background 0.2s,transform 0.2s;}
+.bo:hover{background:var(--dark-orange);transform:translateY(-2px);}
+.bw{display:inline-block;background:transparent;color:rgba(255,255,255,0.7);font-family:'Fjalla One',sans-serif;font-size:0.95rem;letter-spacing:2px;text-transform:uppercase;text-decoration:none;padding:14px 36px;border:1px solid rgba(255,255,255,0.2);transition:border-color 0.2s,color 0.2s;}
+.bw:hover{border-color:var(--orange);color:var(--orange);}
+
+.hero-right{opacity:0;animation:fi 0.8s 0.4s forwards;}
+.trust-card{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-top:4px solid var(--orange);padding:40px 36px;}
+.tc-title{font-family:'Fjalla One',sans-serif;font-size:0.85rem;letter-spacing:3px;text-transform:uppercase;color:var(--orange);margin-bottom:28px;}
+.tr{display:flex;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,0.08);}
+.tr:last-of-type{border-bottom:none;}
+.ti{font-size:1.6rem;width:40px;text-align:center;flex-shrink:0;}
+.tn{font-family:'Fjalla One',sans-serif;font-size:1.6rem;color:var(--orange);line-height:1;}
+.tl{font-size:0.7rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-top:2px;}
+.amish-note{margin-top:24px;background:rgba(232,119,34,0.1);border:1px solid rgba(232,119,34,0.3);padding:14px 18px;display:flex;align-items:center;gap:10px;}
+.an-text{font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--orange);}
+
+.ticker{background:var(--orange);padding:12px 0;overflow:hidden;}
+.tt{display:inline-flex;white-space:nowrap;animation:tick 22s linear infinite;}
+.ti2{font-family:'Fjalla One',sans-serif;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:var(--white);padding:0 28px;}
+.ts{opacity:0.4;}
+
+.services{padding:100px 56px;background:var(--white);}
+.si{max-width:1200px;margin:0 auto;}
+.sk{font-size:0.7rem;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:var(--sky);margin-bottom:12px;}
+.sh{font-family:'Fjalla One',sans-serif;font-size:clamp(2rem,4vw,3.5rem);text-transform:uppercase;letter-spacing:1px;color:var(--dark-blue);margin-bottom:56px;}
+.sh span{color:var(--orange);}
+.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.sc{background:var(--light-blue);border:1px solid var(--border);border-radius:4px;padding:36px 32px;border-top:4px solid transparent;transition:border-top-color 0.25s,transform 0.25s,box-shadow 0.25s;}
+.sc:hover{border-top-color:var(--orange);transform:translateY(-4px);box-shadow:0 12px 40px rgba(27,63,114,0.1);}
+.si3{font-size:2.2rem;margin-bottom:16px;display:block;}
+.sn2{font-family:'Fjalla One',sans-serif;font-size:1.1rem;text-transform:uppercase;letter-spacing:1px;color:var(--dark-blue);margin-bottom:10px;}
+.sd{font-size:0.87rem;font-weight:300;line-height:1.75;color:var(--mid);}
+
+.why{background:var(--dark-blue);padding:100px 56px;}
+.wi{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.wl .sk{color:rgba(255,255,255,0.4);}
+.wl .sh{color:var(--white);margin-bottom:28px;}
+.wt{font-size:0.92rem;font-weight:300;line-height:1.9;color:rgba(255,255,255,0.6);margin-bottom:40px;}
+.feats{display:flex;flex-direction:column;gap:16px;}
+.ft{display:flex;gap:14px;align-items:flex-start;}
+.ft-check{width:32px;height:32px;background:rgba(232,119,34,0.15);border:1px solid var(--orange);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.85rem;color:var(--orange);font-weight:700;}
+.ft-title{font-family:'Fjalla One',sans-serif;font-size:0.9rem;text-transform:uppercase;letter-spacing:1px;color:var(--white);margin-bottom:4px;}
+.ft-text{font-size:0.83rem;font-weight:300;color:rgba(255,255,255,0.55);line-height:1.6;}
+.rvs{display:flex;flex-direction:column;gap:3px;}
+.rv{background:var(--mid-blue);padding:26px 32px;border-left:4px solid var(--orange);}
+.rs{color:var(--orange);font-size:0.85rem;letter-spacing:3px;margin-bottom:10px;}
+.rt{font-size:0.87rem;font-weight:300;font-style:italic;line-height:1.75;color:rgba(255,255,255,0.8);margin-bottom:10px;}
+.ra{font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:rgba(232,119,34,0.7);}
+
+.hours{padding:100px 56px;background:var(--off);}
+.hi{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;}
+.hr{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--border);}
+.hd{font-size:0.75rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--mid);}
+.ht{font-family:'Fjalla One',sans-serif;font-size:0.9rem;text-transform:uppercase;color:var(--dark-blue);}
+.ht.op{color:var(--orange);}
+.cb{background:var(--white);border:1px solid var(--border);border-left:4px solid var(--orange);padding:20px 24px;margin-bottom:10px;}
+.cl2{font-size:0.65rem;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--sky);margin-bottom:6px;}
+.cv{font-family:'Fjalla One',sans-serif;font-size:1rem;text-transform:uppercase;color:var(--dark-blue);}
+.cv a{color:inherit;text-decoration:none;}
+.cv a:hover{color:var(--orange);}
+
+.cta{background:var(--orange);padding:90px 56px;text-align:center;position:relative;overflow:hidden;}
+.cta::before{content:'IB';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Fjalla One',sans-serif;font-size:24rem;color:rgba(0,0,0,0.06);pointer-events:none;letter-spacing:4px;}
+.cp{font-size:0.7rem;font-weight:600;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.6);margin-bottom:16px;position:relative;z-index:1;}
+.ch{font-family:'Fjalla One',sans-serif;font-size:clamp(2.5rem,6vw,6rem);text-transform:uppercase;color:var(--white);line-height:0.95;margin-bottom:14px;position:relative;z-index:1;letter-spacing:2px;}
+.cs{font-size:0.95rem;font-weight:300;color:rgba(255,255,255,0.7);margin-bottom:40px;position:relative;z-index:1;max-width:420px;margin-left:auto;margin-right:auto;line-height:1.8;}
+.bb{display:inline-block;background:var(--dark-blue);color:var(--white);font-family:'Fjalla One',sans-serif;font-size:0.95rem;letter-spacing:3px;text-transform:uppercase;text-decoration:none;padding:18px 48px;transition:transform 0.2s;position:relative;z-index:1;}
+.bb:hover{transform:scale(1.03);}
+
+footer{background:var(--dark-blue);padding:32px 56px;display:flex;align-items:center;justify-content:space-between;}
+.fl{font-family:'Fjalla One',sans-serif;font-size:1.2rem;letter-spacing:2px;text-transform:uppercase;color:var(--white);}
+.fl span{color:var(--orange);}
+.fc{font-size:0.72rem;color:rgba(255,255,255,0.2);letter-spacing:1px;}
+.fa{font-size:0.8rem;color:rgba(255,255,255,0.3);text-align:right;line-height:1.7;font-weight:300;}
+@keyframes fu{from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+@keyframes fi{from{opacity:0;}to{opacity:1;}}
+@keyframes tick{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+@media(max-width:900px){nav{padding:0 20px;}.nav-links{display:none;}.hero-inner{grid-template-columns:1fr;padding:40px 20px;}.hero-right{display:none;}.services,.why,.hours,.cta{padding:80px 20px;}.sg{grid-template-columns:1fr;}.wi{grid-template-columns:1fr;}.hi{grid-template-columns:1fr;}footer{flex-direction:column;gap:14px;text-align:center;padding:28px 20px;}.fa{text-align:center;}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#" class="nl">IB <span>Exteriors</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#hours">Contact</a></li>
+    <li><a href="tel:3305973192" class="nc">Free Estimate</a></li>
+  </ul>
+</nav>
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-roof"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="badge">🏠 Canton, Ohio · Roofing & Siding</div>
+      <h1>Protect<br>Your<br><span>Home.</span></h1>
+      <p class="sub">4.9 Stars · 58 Reviews · Licensed & Insured</p>
+      <p class="desc">IB Exteriors brings expert roofing, siding, and gutter services to Canton homeowners — with Amish craftsmen, transparent pricing, and a team that treats your home like their own.</p>
+      <div class="btns">
+        <a href="tel:3305973192" class="bo">🏠 Free Estimate: (330) 597-3192</a>
+        <a href="#services" class="bw">Our Services →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="trust-card">
+        <div class="tc-title">⭐ Why IB Exteriors?</div>
+        <div class="tr"><div class="ti">⭐</div><div><div class="tn">4.9</div><div class="tl">Google Rating</div></div></div>
+        <div class="tr"><div class="ti">🏗️</div><div><div class="tn">AMISH</div><div class="tl">Master Craftsmen</div></div></div>
+        <div class="tr"><div class="ti">⚡</div><div><div class="tn">FAST</div><div class="tl">1-Day Installs</div></div></div>
+        <div class="tr"><div class="ti">🛡️</div><div><div class="tn">100%</div><div class="tl">Satisfaction Guarantee</div></div></div>
+        <div class="amish-note">
+          <div class="an-text">🏗️ Amish Crew · Expert Craftsmen</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="ticker">
+  <div class="tt">
+    <span class="ti2">Roofing <span class="ts">//</span></span><span class="ti2">Siding <span class="ts">//</span></span><span class="ti2">Gutters <span class="ts">//</span></span><span class="ti2">Insurance Claims <span class="ts">//</span></span><span class="ti2">Free Estimates <span class="ts">//</span></span><span class="ti2">Amish Craftsmen <span class="ts">//</span></span><span class="ti2">Canton Ohio <span class="ts">//</span></span>
+    <span class="ti2">Roofing <span class="ts">//</span></span><span class="ti2">Siding <span class="ts">//</span></span><span class="ti2">Gutters <span class="ts">//</span></span><span class="ti2">Insurance Claims <span class="ts">//</span></span><span class="ti2">Free Estimates <span class="ts">//</span></span><span class="ti2">Amish Craftsmen <span class="ts">//</span></span><span class="ti2">Canton Ohio <span class="ts">//</span></span>
+  </div>
+</div>
+<section class="services" id="services">
+  <div class="si">
+    <div class="sk">What We Do</div>
+    <h2 class="sh">Our <span>Services</span></h2>
+    <div class="sg">
+      <div class="sc"><span class="si3">🏠</span><div class="sn2">Roof Replacement</div><p class="sd">Full tear-off and replacement completed in a single day by our expert Amish crew. Quality materials, spotless cleanup, and a roof that lasts.</p></div>
+      <div class="sc"><span class="si3">🔨</span><div class="sn2">Roof Repair</div><p class="sd">From chimney saddles to missing shingles, we fix leaks and storm damage properly — not with a patch that fails next season.</p></div>
+      <div class="sc"><span class="si3">🏡</span><div class="sn2">Siding</div><p class="sd">New siding transforms your home's appearance and energy efficiency. We install with precision and clean up completely when done.</p></div>
+      <div class="sc"><span class="si3">💧</span><div class="sn2">Gutters & Leaf Guard</div><p class="sd">Gutter installation and leaf protection systems that actually work — keeping water away from your foundation year after year.</p></div>
+      <div class="sc"><span class="si3">📋</span><div class="sn2">Insurance Claims</div><p class="sd">Storm damage? We work with insurance companies daily. We inspect, document, and help you get the coverage you're entitled to.</p></div>
+      <div class="sc"><span class="si3">🔍</span><div class="sn2">Free Inspections</div><p class="sd">Not sure if you need a new roof? We'll inspect it honestly and tell you exactly what we find — no pressure, no upsell.</p></div>
+    </div>
+  </div>
+</section>
+<section class="why" id="why">
+  <div class="wi">
+    <div class="wl">
+      <div class="sk">Why IB Exteriors</div>
+      <h2 class="sh">Canton's <span>Trusted</span><br>Roofers.</h2>
+      <p class="wt">IB Exteriors has earned its 4.9-star rating the hard way — one roof at a time. Our Amish craftsmen bring an exceptional level of precision and work ethic that's rare in the industry. We inspect same-day, communicate throughout, and leave your property cleaner than we found it.</p>
+      <div class="feats">
+        <div class="ft"><div class="ft-check">✓</div><div><div class="ft-title">Same-Day Inspections</div><p class="ft-text">We respond fast and inspect quickly so you know where you stand without waiting weeks.</p></div></div>
+        <div class="ft"><div class="ft-check">✓</div><div><div class="ft-title">Amish Craftsmanship</div><p class="ft-text">Our Amish crews are known for discipline, precision, and a standard of workmanship that's hard to find.</p></div></div>
+        <div class="ft"><div class="ft-check">✓</div><div><div class="ft-title">Transparent Pricing</div><p class="ft-text">Detailed contracts, no hidden fees, no surprises. You know what you're getting before anyone picks up a hammer.</p></div></div>
+      </div>
+    </div>
+    <div class="rvs">
+      <div class="rv"><div class="rs">★★★★★</div><p class="rt">"Joe performed a same-day inspection and worked seamlessly with our insurance company. A full tear-off and re-roof completed in about 6 hours with 10 Amish workers. They spent a good deal of time cleaning up — using magnets to find any stray nails."</p><div class="ra">— Verified Google Review</div></div>
+      <div class="rv"><div class="rs">★★★★★</div><p class="rt">"Working with Jon Miller and his team was a pleasure! Everyone was super nice, hard-working, and very talented. I will definitely be recommending IB Exteriors to any and all who ask."</p><div class="ra">— Verified Google Review</div></div>
+      <div class="rv"><div class="rs">★★★★★</div><p class="rt">"Tyler did a fantastic job on our home! Great quality and craftsmanship. I would highly recommend IB Exteriors to any homeowner. Tyler keeps you informed and up to speed through the entire process."</p><div class="ra">— Verified Google Review</div></div>
+    </div>
+  </div>
+</section>
+<section class="hours" id="hours">
+  <div class="hi">
+    <div>
+      <div class="sk">Availability</div>
+      <h2 class="sh" style="margin-bottom:32px;">Hours &<br><span>Location</span></h2>
+      <div class="hr"><span class="hd">Monday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Tuesday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Wednesday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Thursday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Friday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Saturday</span><span class="ht op">Available 24 Hours</span></div>
+      <div class="hr"><span class="hd">Sunday</span><span class="ht op">Available 24 Hours</span></div>
+    </div>
+    <div>
+      <div class="sk">Get Your Free Estimate</div>
+      <h2 class="sh" style="margin-bottom:32px;">Contact <span>Us</span></h2>
+      <div class="cb"><div class="cl2">Phone</div><div class="cv"><a href="tel:3305973192">(330) 597-3192</a></div></div>
+      <div class="cb"><div class="cl2">Address</div><div class="cv"><a href="https://maps.google.com/?q=3327+Middlebranch+Ave+NE,+Canton+OH+44705" target="_blank">3327 Middlebranch Ave NE<br>Canton, OH 44705</a></div></div>
+      <div class="cb"><div class="cl2">Google Rating</div><div class="cv">4.9 Stars · 58+ Reviews</div></div>
+      <a href="tel:3305973192" class="bo" style="display:block;text-align:center;margin-top:12px;">🏠 Call for Free Estimate →</a>
+    </div>
+  </div>
+</section>
+<section class="cta">
+  <div class="cp">Licensed · Insured · Canton, Ohio</div>
+  <h2 class="ch">Protect Your<br>Home Today.</h2>
+  <p class="cs">Call IB Exteriors for a free inspection and estimate. No pressure, honest assessment, expert work.</p>
+  <a href="tel:3305973192" class="bb">📞 (330) 597-3192</a>
+</section>
+<footer>
+  <div class="fl">IB <span>Exteriors</span></div>
+  <div class="fc">© 2026 · Canton, Ohio</div>
+  <div class="fa">3327 Middlebranch Ave NE<br>Canton, OH 44705</div>
+</footer>
+</body>
+</html>
